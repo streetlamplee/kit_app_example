@@ -1,0 +1,3 @@
+[submodule "kit-app-template"]
+	path = kit-app-template
+	url = https://github.com/NVIDIA-Omniverse/kit-app-template.git
